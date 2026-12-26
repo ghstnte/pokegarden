@@ -1,0 +1,11 @@
+# Gradle caches and build output
+.gradle/
+build/
+out/
+
+# Local Fabric development worlds, logs, and settings
+run/
+
+# IntelliJ IDEA project settings
+.idea/
+*.iml
