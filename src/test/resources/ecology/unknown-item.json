@@ -1,0 +1,6 @@
+{
+  "species": "species:caterpie",
+  "appearance": { "kind": "garden_rank", "target": 1 },
+  "visit": { "kind": "loose_item_count", "id": "item:rock", "reachable": true, "target": 1 },
+  "resident": { "kind": "structure_claimed", "id": "structure:sheltered_branch" }
+}

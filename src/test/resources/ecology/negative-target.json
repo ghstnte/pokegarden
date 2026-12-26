@@ -1,0 +1,11 @@
+{
+  "species": "species:caterpie",
+  "appearance": { "kind": "garden_rank", "target": 1 },
+  "visit": { "ref": "appearance" },
+  "resident": {
+    "all": [
+      { "kind": "structure_claimed", "id": "structure:sheltered_branch" },
+      { "kind": "item_consumed_count", "id": "item:leaf_cluster", "scope": "current_visit", "target": -3 }
+    ]
+  }
+}

@@ -7,10 +7,13 @@ appear at the edge of your garden, come in for a visit, and decide to stay.
 The first playable goal is one garden and one Caterpie. Grow a leafy tree,
 leave out Leaf Clusters, and give your visitor a Sheltered Branch to claim.
 
-**Phase 2** adds one shared garden per world. Use `/pokegarden define` to
+**Phase 3** checks Caterpie’s rules in the shared garden. Use `/pokegarden define` to
 place it, `/pokegarden inspect` to scan the habitat and `/pokegarden rank <n>`
 to set its rank. Defining a garden and changing rank require permission level 2.
-Managed Pokémon visits are still planned.
+
+Run `/pokegarden inspect caterpie` to see each requirement and its progress.
+Lures, paths, meals and claims show as unknown until the server can measure
+them. Managed Pokémon visits are still planned.
 
 ## Locked stack
 
@@ -50,4 +53,5 @@ The wrapper (`./gradlew`) runs the Gradle version selected by the project.
 - [Phase 0 walkthrough](docs/design/overview.md#phase-0-walkthrough) explains the four files in this first commit.
 - [Phase 1 walkthrough](docs/phase-1-walkthrough.md) follows a capture from the Fabric entrypoint to the log and explains the build.
 - [Phase 2 walkthrough](docs/phase-2-walkthrough.md) shows how to place, scan and save the shared garden.
+- [Phase 3 walkthrough](docs/phase-3-walkthrough.md) follows a JSON rule from a server datapack to the inspection report.
 - [Coding agent guide](AGENTS.md) explains how to make changes and verify game APIs.
