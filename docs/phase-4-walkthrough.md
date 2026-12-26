@@ -195,7 +195,7 @@ unmarked entity alone even if its UUID conflicts.
 
 [CobblemonAdapter.java](../src/main/java/dev/ghstnte/pokegarden/integration/CobblemonAdapter.java)
 contains all calls into Cobblemon. Fabric's entity-load callback queues
-only Pokémon with the `pokegarden:managed` entity tag. At the end of the
+only Pokémon with the `pokegarden_managed` entity tag. At the end of the
 tick the adapter drops stale IDs and wrong dimensions, after Minecraft
 has finished adding entities. Each complete garden update also looks up
 the canonical UUID. Normal world loads reuse the existing individual.

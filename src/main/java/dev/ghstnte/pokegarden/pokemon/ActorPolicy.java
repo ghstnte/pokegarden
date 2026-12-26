@@ -4,7 +4,7 @@ import java.util.Set;
 import java.util.UUID;
 
 public final class ActorPolicy {
-    public static final String TAG = "pokegarden:managed";
+    public static final String TAG = "pokegarden_managed";
 
     private ActorPolicy() {
     }

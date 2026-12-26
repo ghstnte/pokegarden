@@ -125,7 +125,7 @@ The examples below are expected results for you to check in the game.
 
 ## Check a reload, a missing entity and wild captures
 
-12. Run `/execute as @e[tag=pokegarden:managed] run say Garden actor`.
+12. Run `/execute as @e[tag=pokegarden_managed] run say Garden actor`.
     Expect one message. Save and Quit to Title. Reopen the same world,
     wait a few seconds, run the same count check and `/pokegarden debug`.
     Expect exactly one message again, the same two IDs, three meals,
@@ -134,7 +134,7 @@ The examples below are expected results for you to check in the game.
 13. Walk or fly far enough away to unload the platform, then return with
     `/tp @s 0.5 101 0.5`. Repeat the checks. Spawn chunks may stay loaded.
     For a deliberate missing-view test in this disposable world only, run
-    `/kill @e[tag=pokegarden:managed,limit=1]`. Wait for removal and a
+    `/kill @e[tag=pokegarden_managed,limit=1]`. Wait for removal and a
     full update. The server should restore one actor with the same IDs.
 14. Throw another Poké Ball at the resident. Check for the same protection.
     Find an ordinary wild Pokémon elsewhere in the world, outside battle,
