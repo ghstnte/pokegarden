@@ -74,6 +74,26 @@ PokeGarden to the intermediary names Fabric uses to load mods for this game
 version. This is why we inspect the JARs on the compiler's search path
 (the *classpath*) as well as the original download.
 
+### Why a Java project applies the Kotlin plugin
+
+PokeGarden is entirely Java. Cobblemon uses Kotlin, which stores extra
+descriptions of properties and their types in a class annotation called
+`@kotlin.Metadata`. At startup, Cobblemon uses reflection to read those
+descriptions on `Species`. Fabric's **Intermediary** name for one of the
+types is `net.minecraft.class_2960`. In our development game the same class
+has Mojang's name, `net.minecraft.resources.ResourceLocation`.
+
+Loom 1.17.21 rewrites the compiled instructions but only remaps Kotlin
+metadata when `org.jetbrains.kotlin.jvm` is applied in [build.gradle](../build.gradle).
+We use 2.2.20 to match Cobblemon's Kotlin. Without it, reflection looks for
+`class_2960` and startup fails. If you built before this change, delete
+`.gradle/loom-cache/remapped_mods` once so Loom rebuilds the development JARs.
+
+We checked the `d2` list in `javap -v` on the remapped Cobblemon 1.8.4+1.21.1
+JAR. Three references in `SpeciesAdditions` and four in `Species` changed
+to `ResourceLocation`. Loading `SpeciesAdditions$AdditionParameterAdapter`
+with Java's `Class.forName` then ran the same reflection code successfully.
+
 ## Follow the code in the order it runs
 
 ### 1. Fabric finds PokeGarden
