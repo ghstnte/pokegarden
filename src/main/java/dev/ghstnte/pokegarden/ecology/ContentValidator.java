@@ -23,7 +23,7 @@ final class ContentValidator {
         JsonObject root = object(document, "$");
         fields(root, "", "species", "appearance", "visit", "resident");
         String species = text(root.get("species"), "species");
-        if (!SpeciesRuleLoader.SPECIES.contains(name) || !species.equals("species:" + name)) {
+        if (!SpeciesRuleLoader.SPECIES.equals(name) || !species.equals("species:" + name)) {
             throw invalid("species", "known species matching the filename", root.get("species"));
         }
         Requirement appearance = node(root.get("appearance"), "appearance", null);

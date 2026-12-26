@@ -5,7 +5,7 @@
   "name": "PokeGarden",
   "environment": "*",
   "entrypoints": {
-    "main": ["dev.ghstnte.pokegarden.PokeGardenMod"]
+    "main": ["dev.ghstnte.pokegarden.PokeGardenMod", "dev.ghstnte.pokegarden.GardenItems"]
   },
   "depends": {
     "fabricloader": ">=0.17.2",

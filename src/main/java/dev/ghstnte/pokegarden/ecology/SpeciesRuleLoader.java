@@ -12,10 +12,19 @@ import net.minecraft.server.packs.resources.ResourceProvider;
 
 import java.io.IOException;
 import java.io.Reader;
-import java.util.Set;
+import java.nio.charset.StandardCharsets;
 
 public final class SpeciesRuleLoader {
-    public static final Set<String> SPECIES = Set.of("caterpie");
+    public static final String SPECIES = bundledName();
+
+    private static String bundledName() {
+        try (var file = SpeciesRuleLoader.class.getResourceAsStream("/pokegarden-species.txt")) {
+            return new String(file.readAllBytes(), StandardCharsets.UTF_8).strip();
+        } catch (IOException error) {
+            throw new ExceptionInInitializerError(error);
+        }
+    }
+
     private static final TypeAdapter<JsonElement> VALUE = new Gson().getAdapter(JsonElement.class);
 
     private SpeciesRuleLoader() {
