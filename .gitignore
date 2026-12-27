@@ -5,6 +5,7 @@ out/
 
 # Local Fabric development worlds, logs, and settings
 run/
+/logs/
 
 # IntelliJ IDEA project settings
 .idea/
