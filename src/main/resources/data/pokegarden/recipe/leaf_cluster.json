@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "tag": "minecraft:leaves" },
+    { "tag": "minecraft:leaves" }
+  ],
+  "result": { "id": "pokegarden:leaf_cluster", "count": 1 }
+}

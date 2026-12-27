@@ -7,13 +7,15 @@ appear at the edge of your garden, come in for a visit, and decide to stay.
 The first playable goal is one garden and one Caterpie. Grow a leafy tree,
 leave out Leaf Clusters, and give your visitor a Sheltered Branch to claim.
 
-**Phase 3** checks Caterpie’s rules in the shared garden. Use `/pokegarden define` to
-place it, `/pokegarden inspect` to scan the habitat and `/pokegarden rank <n>`
-to set its rank. Defining a garden and changing rank require permission level 2.
+**Phase 4** runs the first visit on the server. Stand on flat ground and use
+`/pokegarden define`. Give the garden six grass or moss tiles and a log
+with leaves touching its side. Drop Leaf Clusters with Q on clear ground
+connected to the edge. After three meals and a claim on a log with leaves
+directly above it, the visitor settles down as a resident.
 
-Run `/pokegarden inspect caterpie` to see each requirement and its progress.
-Lures, paths, meals and claims show as unknown until the server can measure
-them. Managed Pokémon visits are still planned.
+Use `/pokegarden inspect` for the habitat summary or `/pokegarden inspect caterpie`
+and `/pokegarden debug` for live progress and blocked conditions. Defining a
+garden and setting `/pokegarden rank <n>` require permission level 2.
 
 ## Locked stack
 
@@ -54,4 +56,6 @@ The wrapper (`./gradlew`) runs the Gradle version selected by the project.
 - [Phase 1 walkthrough](docs/phase-1-walkthrough.md) follows a capture from the Fabric entrypoint to the log and explains the build.
 - [Phase 2 walkthrough](docs/phase-2-walkthrough.md) shows how to place, scan and save the shared garden.
 - [Phase 3 walkthrough](docs/phase-3-walkthrough.md) follows a JSON rule from a server datapack to the inspection report.
+- [Phase 4 walkthrough](docs/phase-4-walkthrough.md) follows a visit from the first appearance through a world reload.
+- [Desktop checklist](docs/first-playable-test-checklist.md) builds a test garden one step at a time.
 - [Coding agent guide](AGENTS.md) explains how to make changes and verify game APIs.
