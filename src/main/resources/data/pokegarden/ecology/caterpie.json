@@ -1,0 +1,23 @@
+{
+  "species": "species:caterpie",
+  "appearance": {
+    "all": [
+      { "kind": "garden_rank", "target": 1 },
+      { "kind": "terrain_tile_count", "id": "terrain:meadow", "target": 6 },
+      { "kind": "plant_count", "id": "plant:leafy_tree", "target": 1 }
+    ]
+  },
+  "visit": {
+    "all": [
+      { "ref": "appearance" },
+      { "kind": "loose_item_count", "id": "item:leaf_cluster", "reachable": true, "target": 1 },
+      { "kind": "path_exists" }
+    ]
+  },
+  "resident": {
+    "all": [
+      { "kind": "item_consumed_count", "id": "item:leaf_cluster", "scope": "current_visit", "target": 3 },
+      { "kind": "structure_claimed", "id": "structure:sheltered_branch" }
+    ]
+  }
+}
