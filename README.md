@@ -7,8 +7,10 @@ appear at the edge of your garden, come in for a visit, and decide to stay.
 The first playable goal is one garden and one Caterpie. Grow a leafy tree,
 leave out Leaf Clusters, and give your visitor a Sheltered Branch to claim.
 
-**Phase 1** loads PokeGarden and logs the player and species on each successful
-Cobblemon capture. Garden gameplay is still planned.
+**Phase 2** adds one shared garden per world. Use `/pokegarden define` to
+place it, `/pokegarden inspect` to scan the habitat and `/pokegarden rank <n>`
+to set its rank. Defining a garden and changing rank require permission level 2.
+Managed Pokémon visits are still planned.
 
 ## Locked stack
 
@@ -47,4 +49,5 @@ The wrapper (`./gradlew`) runs the Gradle version selected by the project.
 - [Design overview](docs/design/overview.md) covers the garden rules, Caterpie's visit, and how the game will remember residents.
 - [Phase 0 walkthrough](docs/design/overview.md#phase-0-walkthrough) explains the four files in this first commit.
 - [Phase 1 walkthrough](docs/phase-1-walkthrough.md) follows a capture from the Fabric entrypoint to the log and explains the build.
+- [Phase 2 walkthrough](docs/phase-2-walkthrough.md) shows how to place, scan and save the shared garden.
 - [Coding agent guide](AGENTS.md) explains how to make changes and verify game APIs.
